@@ -1,5 +1,6 @@
 **Applied AI Solutions for Business and Technology**<br>
 **Srinivas Pathakamuri**<br>
+
 **Reflection section**<br>
 
 What you learned across all modules<br>
@@ -23,7 +24,7 @@ Communication: I improved at explaining results clearly, documenting my steps, a
 How these projects prepare you for real-world ML tasks<br>
 These projects prepared me for real-world machine learning by practicing the full workflow: preparing data, choosing and tuning a model, and testing it on unseen data. I learned that a single accuracy score can mislead, so I evaluate models with confusion matrices, precision and recall. I also learned that careful scaling, tuning and limiting overfitting often help more than a more complex model. Finally, clear code, documentation and visualizations taught me to explain results so teammates and decision makers can trust and use them.<br>
 
-AI Statement (Write a paragraph on how you used Generative AI for these projects)<br>
+**AI Statement (Write a paragraph on how you used Generative AI for these projects)<br>**
 I used generative AI (Claude, Gemini) as a support tool while completing these projects. It helped me draft and debug Python code, build and run notebooks, suggest approaches for model tuning and evaluation, and explain concepts such as feature scaling, overfitting and evaluation metrics. I also used it to help organize, paraphrase and edit my written reflections and discussion responses. I reviewed the code and results it produced, ran the code, and edited the written text so that it reflects my own understanding and experience. I remain responsible for the accuracy of the final work and for following the course's academic integrity policy.<br>
 Projects completed in this course:<br>
 Project 1 Chapter 1: Machine Learning Review<br>
@@ -33,5 +34,6 @@ Project 4 Chapter 6: Decision Trees<br>
 Project 5 Chapter 8: Dimensionality Reduction<br>
 Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
-Link to the Project Notebooks:<br> 
+
+**Link to the Project Notebooks:<br>** 
 https://drive.google.com/drive/folders/1S1WrhdeRmRYA2uWHBicK8iLWcNZSBVpO?usp=sharing
