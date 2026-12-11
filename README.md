@@ -1,6 +1,7 @@
-Applied AI Solutions for Business and Technology<br>
-Srinivas Pathakamuri<br>
-Reflection section<br>
+**Applied AI Solutions for Business and Technology**<br>
+**Srinivas Pathakamuri**<br>
+**Reflection section**<br>
+
 What you learned across all modules<br>
 The course began with the full workflow of a machine learning project, and it showed me that good results depend on every step, from cleaning the data to checking the final model.<br>
 In the classification module, I learned to read confusion matrices, precision, recall and ROC curves, which helped me see not only how accurate a model was but also which mistakes it made.<br>
